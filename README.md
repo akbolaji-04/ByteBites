@@ -31,8 +31,6 @@ No refresh buttons. No fake delays.
 - Backend: Firebase (Auth, Firestore, Storage)
 - Structure: A lightweight MVC-style setup using ES modules
 
-I intentionally avoided frameworks here to strengthen my core JavaScript and DOM skills.
-
 ---
 
 ## Features
@@ -48,13 +46,6 @@ I intentionally avoided frameworks here to strengthen my core JavaScript and DOM
 - Menu management with full CRUD operations
 
 ---
-
-## Screenshots
-### Customer Menu
-![Customer Menu](screenshots/customer-menu.png)
-
-### Admin Dashboard
-![Admin Dashboard](screenshots/admin-dashboard.png)
 
 ---
 
